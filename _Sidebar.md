@@ -1,1 +1,1 @@
-[[[http://cdn.donparlay.com/img/logo/dotworkers/rediseno-logodotworkers-01.png|alt="Dotworkers"]]](http://dotworkers.com/)
+[[[https://dls.dotworkers.com/assets/img/dotworkers.png|alt="Dotworkers"]]](http://dotworkers.com/)
