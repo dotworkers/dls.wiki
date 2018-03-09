@@ -1,5 +1,5 @@
 ###API Reference
-- [[1.0-Requerimientos-para-Integración]]
+- [[1.1-Autenticación-de-Usuarios]]
 - [[1.1-Autenticación-de-Usuarios-en-SportsBook]]
 - [[1.2-Consultar-Balance-de-Billetera]]
 - [[1.3-Debitar-saldo-en-Billetera-Cliente]]
