@@ -5,6 +5,7 @@
 - [[1.2-Consultar-Balance-de-Billetera]]
 - [[1.3-Debitar-saldo-en-Billetera-Cliente]]
 - [[1.4-Acreditar-saldo-en-Billetera-Cliente]]
+- [[Autenticación-Agencia]]
 
 ===============
 
