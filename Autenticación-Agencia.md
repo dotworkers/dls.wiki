@@ -7,7 +7,7 @@ https://api.v2.dls.dotworkers.com/security/auth/agency
 | :-- | :--:| :-- |
 | dls-token | HEADER,GET | Token del cliente que realiza la solicitud.<br/>**Ejemplo:** fdff8e81-c016-4b75-a518-e64e2e291af8 |
 | product | GET | Producto para el cual solicita el acceso<br/>**Ejemplo:** spin500 |
-| currency | GET | Moneda a generar<br/>**Ejemplo:** spin500 |
+| currency | GET | Moneda a generar<br/>**Ejemplo:** VEF |
 ##### Petición de Ejemplo
 > curl -X POST -H "dls-token: fdff8e81-c016-4b75-a518-e64e2e291af8" 'https://api.v2.dls.dotworkers.com/security/auth/agency'
 
