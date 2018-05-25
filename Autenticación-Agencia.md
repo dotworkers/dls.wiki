@@ -26,15 +26,9 @@ Una vez que se envíen los datos hacía la URL de la API, el sistema verifica si
     },
     "content": {
       "token": "24eabd31-ff9f-4302-bea2-b755e3238f63",
-      "lobby": "//app.v2.dls.dotworkers.com/launch/24eabd31-ff9f-4302-bea2-b755e3238f63"
     }
   }
 }
 ```
 
-Una vez obtenida la respuesta, se debe tomar el contenido de la variable `:token` y conectarse a la URL de la interfaz que se muestra a continuación
-
-##### URL Interfaz
-https://app.v2.dls.dotworkers.com/launch/:token
-
-Y con eso, el usuario ya tiene una sesión activa para poder utilizar el sistema.
+Una vez obtenida la respuesta, se debe tomar el contenido de la variable `:token` y conectarse a la URL de la interfaz dada.
